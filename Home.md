@@ -6,4 +6,6 @@ in the wiki you can read in our wiki pages:
 2. GraphAlgo - directed weighted graph algorithms class
 3. Comparisons
 
+### Ploting example using matplotlib library (read more in GraphAlgo page)
+
 ![graph example](https://github.com/kggold4/ObjectOriented_S2020_Ex3/blob/main/images/Figure_1.png)
