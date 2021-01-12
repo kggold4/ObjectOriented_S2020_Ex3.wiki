@@ -10,4 +10,4 @@ in the wiki you can read in our wiki pages:
 
 ### <i>Ploting example using matplotlib library (read more in GraphAlgo page):</i>
 
-<ing src="https://github.com/kggold4/ObjectOriented_S2020_Ex3/blob/main/images/Figure_1.png">
+<img src="https://github.com/kggold4/ObjectOriented_S2020_Ex3/blob/main/images/Figure_1.png">
