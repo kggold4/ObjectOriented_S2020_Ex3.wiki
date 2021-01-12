@@ -1,6 +1,9 @@
 # Welcome to the ObjectOriented_S2020_Ex3 wiki!
-In this project we implements directed weighted graph and some algorithms.
+In this project we implements directed weighted graph data structure and implement GraphAlgo class that contains some directed weighted graph algorithms (aka shortest-path, strong-components, save and load to json files, ploting and more) using Python Programming language, in addition we compare the performance of the graph and the graph algorithms with our Ex2 java project (also implement directed weighted graph and algorithms) and the NetworkX python graphs library.
 
-this project is to implement directed weighted data structure and graph algorithms using Python Programming language, in this project we have three parts that you can see in different wiki page - DiGraph, GraphAlgo and Comparisons.
+in the wiki you can read in our wiki pages:
+1. DiGraph - directed weighted graph data structure class
+2. GraphAlgo - directed weighted graph algorithms class
+3. Comparisons
 
 ![graph example](https://github.com/kggold4/ObjectOriented_S2020_Ex3/blob/main/images/Figure_1.png)
