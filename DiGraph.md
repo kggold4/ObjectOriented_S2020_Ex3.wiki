@@ -14,6 +14,8 @@ This is a DiGraph class use another class for representing nodes in the graph ca
 
 The class has a road-system or communication network in mind - and supports a large number of nodes (over 100,000). The implementation is based on an efficient compact representation.
 
+### Class methods:
+
 1. ``v_size()`` - return the number of nodes in the graph (|V|)
 2. ``e_size()`` - return the number of edges in the graph (|E|)
 3. ``get_all_v()`` - return a dictionary of graph nodes {(node_id : NodeData)}
