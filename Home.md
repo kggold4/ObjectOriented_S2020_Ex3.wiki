@@ -2,9 +2,11 @@
 In this project we implements directed weighted graph data structure and implement GraphAlgo class that contains some directed weighted graph algorithms (aka shortest-path, strong-components, save and load to json files, ploting and more) using Python Programming language, in addition we compare the performance of the graph and the graph algorithms with our Ex2 java project (also implement directed weighted graph and algorithms) and the NetworkX python graphs library.
 
 in the wiki you can read in our wiki pages:
-1. DiGraph - directed weighted graph data structure class
-2. GraphAlgo - directed weighted graph algorithms class
-3. Comparisons
+1. DiGraph - directed weighted graph data structure class.
+2. GraphAlgo - directed weighted graph algorithms class.
+3. NodeData - node (vertex) in DiGraph.
+4. GraphCreator
+5. Comparisons
 
 ### <i>Ploting example using matplotlib library (read more in GraphAlgo page):</i>
 
