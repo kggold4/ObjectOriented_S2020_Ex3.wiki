@@ -5,6 +5,11 @@ and with NetworkX library algorithms - see in <a href="https://networkx.org/">ne
 
 <br>
 
+* this tests executed on a intel i7-8750H (6 cores (12 virtual cores)) CPU with 16GB RAM and a GTX 1070 GPU 8GB
+
+<br>
+
+
 ### <i>Algorithms Performance Comparisons:</i>
 
 <table>
