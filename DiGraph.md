@@ -2,12 +2,10 @@
 
 <i>this class implement directed weighted graph data structure that contains several nodes (vertex) with edges between them.</i>
 
-### In this class we used 3 dictionary:
+### In this class we used 3 dictionaries:
 
 1. nodes- basic dictionary for all the nodes in the graph, the key will be the node_id and the value is NodeData object.
-
 2. childes- dictionary that will contains in as a key the parent id of node and in the value another dictionary for each key node_id of a child and the value is the weight of the edge between the parent and the child.
-
 3. parents- dictionary that will contains in as a key the child id of node and in the value another dictionary for each key node_id of a parent and the value is the weight of the edge between the child and the parent.
 
 We can see that the class contains following functions:
