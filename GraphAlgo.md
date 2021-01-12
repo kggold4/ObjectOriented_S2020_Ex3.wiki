@@ -1,5 +1,6 @@
 # GraphAlgo class:
 <i>This class implement a number of algorithms on a directional weighted graphs.</i>
+* This graphAlgo class algorithms is working in a DiGraph objcet class.
 ### class methods:
 
 1. ``get_graph()`` - return the init graph.
